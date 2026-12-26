@@ -8,6 +8,7 @@ Static website for **LAU Christian HomeSchool**, hosted with GitHub Pages.
 - `courses.html` &mdash; Classical curriculum tables (Lower Class, Upper Class, Electives)
 - `showcase.html` &mdash; Student photo gallery with accessible lightbox dialog and Scratch projects
 - `resources.html` &mdash; Curated STEM, enrichment, and Maryland homeschooling links
+- `college-admissions.html` &mdash; AdmitLens college admissions predictor tool (189 U.S. universities)
 - `about.html` &mdash; Mission, head teacher bio, 1 Timothy 4:12 verse, and guiding pillars
 - `contact.html` &mdash; Microsoft Forms inquiry page with direct link fallback
 - `assets/css/styles.css` &mdash; Modern vanilla CSS design system with automatic light/dark mode
