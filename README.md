@@ -1,6 +1,6 @@
-# LAU Christian HomeSchool (`lauchs.org`)
+# LAU Christian Homeschool (`lauchs.org`)
 
-Static website for **LAU Christian HomeSchool**, hosted with GitHub Pages.
+Static website for **LAU Christian Homeschool**, hosted with GitHub Pages.
 
 ## Structure
 
