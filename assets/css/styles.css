@@ -697,15 +697,6 @@ a:hover {
   max-inline-size: 34rem;
 }
 
-.hero-eyebrow {
-  font-size: 0.84rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #f3c969;
-  margin-block-end: 0.65rem;
-}
-
 .hero-copy h1 {
   color: #ffffff;
   margin-block-end: 1rem;
@@ -717,12 +708,6 @@ a:hover {
   color: rgba(242, 246, 252, 0.94);
   max-inline-size: 46ch;
   margin-block-end: 1.7rem;
-}
-
-.hero-copy p.hero-eyebrow {
-  color: #f3c969;
-  font-size: 0.84rem;
-  margin-block-end: 0.65rem;
 }
 
 .hero-actions {
