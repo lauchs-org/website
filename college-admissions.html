@@ -138,6 +138,17 @@
       box-shadow: 0 10px 25px -5px rgba(0,0,0,0.22);
     }
   </style>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Q8REKBDCW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Q8REKBDCW', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] min-h-full">
   <div class="border-b border-[var(--border)] bg-[var(--secondary)]">
