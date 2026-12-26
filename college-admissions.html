@@ -189,6 +189,17 @@
     </div>
   </header>
 
+  <!-- Informational Notice Banner -->
+  <div class="border-b border-[var(--border)] tint-warning" role="note" aria-label="Informational notice">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 text-xs text-[var(--foreground)]">
+      <p class="m-0">
+        <strong class="font-semibold">For informational &amp; educational purposes only.</strong>
+        Predictions are approximate estimates &mdash; not guarantees of admission or official admissions advice. Always verify deadlines, tuition, and testing policies directly with each college.
+      </p>
+      <a href="#disclaimer" class="font-semibold text-[var(--link)] hover:underline whitespace-nowrap shrink-0">Read full disclaimer &darr;</a>
+    </div>
+  </div>
+
   <!-- Mobile Top Switcher -->
   <div class="lg:hidden sticky top-0 z-30 bg-[var(--background)] border-b border-[var(--border)] px-4 py-2">
     <div class="flex gap-1.5 overflow-x-auto no-scrollbar" role="tablist" aria-label="Mobile view switcher">
@@ -716,6 +727,28 @@
       </section>
     </div>
   </main>
+
+  <!-- Disclaimer & Limitation of Liability Footer -->
+  <footer id="disclaimer" class="mt-8 border-t border-[var(--border)] bg-[var(--card)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-4 text-xs leading-relaxed text-[var(--muted-foreground)]">
+      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 pb-3 border-b border-[var(--card-border)]">
+        <h2 class="text-sm font-semibold text-[var(--foreground)]">Disclaimer &amp; Limitation of Liability</h2>
+        <span>Last reviewed: December 2026</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3">
+        <p><strong class="text-[var(--foreground)]">Informational Use Only:</strong> AdmitLens is provided by LAU Christian HomeSchool solely for general educational and informational purposes. It does not constitute official college admissions counseling, financial advice, or professional guidance.</p>
+        <p><strong class="text-[var(--foreground)]">No Guarantee of Results:</strong> All percentages, classifications (Reach/Target/Likely), and tuition estimates are directional projections generated from simplified models and approximate historical data. Actual admissions decisions are holistic and unpredictable and may differ substantially. LAU Christian HomeSchool makes no guarantee of admission, scholarship, or financial aid outcomes at any institution.</p>
+        <p><strong class="text-[var(--foreground)]">Provided &ldquo;As Is&rdquo; &mdash; No Warranties:</strong> Content and estimates are provided &ldquo;as is&rdquo; and &ldquo;as available,&rdquo; without warranties of any kind (express or implied), including accuracy, completeness, timeliness, or fitness for a particular purpose. Users are responsible for verifying all admissions requirements, deadlines, test policies, and costs directly on each university&rsquo;s official website.</p>
+        <p><strong class="text-[var(--foreground)]">No Affiliation or Endorsement:</strong> LAU Christian HomeSchool is not affiliated with, sponsored by, or endorsed by any university listed, the College Board (SAT/AP), ACT, or the Common Data Set Initiative.</p>
+        <p><strong class="text-[var(--foreground)]">Limitation of Liability:</strong> To the fullest extent permitted by applicable law, LAU Christian HomeSchool, its organizers, teachers, and contributors shall not be liable for any direct, indirect, incidental, or consequential damages, losses, or decisions (including application fees, enrollment choices, or missed deadlines) arising from the use of or reliance on this tool.</p>
+        <p><strong class="text-[var(--foreground)]">Privacy:</strong> All profile inputs and saved shortlists remain in your browser (<code>localStorage</code>). This tool does not collect, transmit, or store student data on any server.</p>
+      </div>
+      <div class="pt-3 border-t border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2">
+        <span>&copy; 2026 LAU Christian HomeSchool. All rights reserved.</span>
+        <a href="./index.html" class="font-medium text-[var(--link)] hover:underline">&larr; Back to LAU Christian HomeSchool</a>
+      </div>
+    </div>
+  </footer>
 
   <!-- School Detail Modal -->
   <div id="detailModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
