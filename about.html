@@ -1,167 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<link rel="apple-touch-icon" sizes="76x76" href="./assets/img/favicon.png">
-<link rel="icon" type="image/png" href="./assets/img/favicon.png">
-<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
-<title>LAU Christian Homeschool - Resources</title>
-<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, shrink-to-fit=no' name='viewport'/>
-    
-<!-- Google Font -->
-<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700|Source+Sans+Pro:400,700" rel="stylesheet">
-    
-<!-- Font Awesome Icons -->
-<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
-    
-<!-- Main CSS -->
-<link href="./assets/css/main.css" rel="stylesheet"/>
-    
-<!-- Docs CSS -->
-<link href="./assets/css/vendor/bootstrap-toc.css" rel="stylesheet"/>
-<link href="./assets/css/vendor/prism.css" rel="stylesheet"/>
-    
-</head>
-    
-<body>  
-    
-    
-<!----------------------------------------------------------------------
-End fixed sidebar
------------------------------------------------------------------------->
-
-<nav id="toc" class="fixedsidebar d-none d-lg-block">  
-    <div>
-	<img height="40" src="./assets/img/favicon.png">
-         <span class="navbar-brand mr-2"><a class="text-dark navbar-brand" href="./index.html"><strong>LAUCHS</strong>.org</a></span>
-    </div> 
-</nav>
-    
-<!----------------------------------------------------------------------
-End fixed sidebar
-------------------------------------------------------------------------> 
-    
-       
-<main class="content-withfixedsidebar">
-    
-    
-<!----------------------------------------------------------------------
-NAVBAR (remove topnav if you don't want changed nav background on scroll)
------------------------------------------------------------------------->
-<nav class="topnav navbar navbar-expand-lg navbar-light bg-white fixed-top">
-<div class="container">
-	<a class="navbar-brand d-lg-none" href="./index.html"><img height="40" src="./assets/img/favicon.png"><strong>LAU Christian HomeSchool</strong></a>
-	<button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
-	<span class="navbar-toggler-icon"></span>
-	</button>
-	<div class="navbar-collapse collapse" id="navbarColor02">
-		<ul class="navbar-nav mr-auto d-flex align-items-center">
-			<li class="nav-item">
-			<a class="nav-link" href="./index.html">&larr; Back to home</a>
-			</li>
-		</ul>
-	</div>
-</div>
-</nav>
-<!-- End Navbar -->
-    
-<!-------------------------------------
-HEADER
---------------------------------------->
-<div class="jumbotron jumbotron-fluid mb-3 pb-0 bg-white position-relative">
-	<div class="container h-100 tofront">
-		<div class="row align-items-center justify-content-center text-center">
-			<div class="col-md-10">
-				<h1 class="display-3 text-dark">About Us</h1>
-			</div>
-		</div>
-	</div>
-</div>
-<!--- END HEADER -->
-
-<!-- DOCS CONTENT -->
-<div class="container pt-5 pb-5 mb-5">
-	<div class="row justify-content-center">
-      
-<div class="col-lg-11">
-<div id="docsarea" class="font-weight-normal">
-    
-<p>We are a Maryland-based homeschool group that uses classical models to equip our children with foundational knowledge in STEM, art, history, and literature. Most importantly, we guide them to develop Christ-like characters and to live according to God's Word.</p>
-</p>
-<p>Our group meets in northern Montgomery County. Please <a href="contact.html">contact us</a> if you would like to learn about our group.</p>
-
-<h2>Head Teacher</h2>
-<p>Dr. Joyce Lau received her doctorate degree in biochemistry from Johns Hopkins University Bloomberg School of Public Health. With a passion in teaching, she started homeschooling when her son entered 2nd grade, and has been tutoring IEW and classical conversation classes for several years in the community. 
-Dr. Lau also serves as the children ministry deacon in her church, teaching sunday schools and responsible for school administration. She homeschools her two children and enjoys reading and gardening.</p> 
-<br/>
-
-<p><b>Don’t let anyone look down on you because you are young, but set an example for the believers in speech, in conduct, in love, in faith and in purity.<br/><div style="text-align:right">- 1 Timothy 4:12</div></b></p>
-
-<br/>
-<!-- End DOCS -->
-    
-
-<!--------------------------------------
-FOOTER
---------------------------------------->
-<footer class="bg-white border-top p-3 text-muted small">
-	<div class="row align-items-center justify-content-between">
-		<div>
-		<img height="20" src="./assets/img/favicon.png">
-            <span class="navbar-brand mr-2"><strong>LAUCHS.org</strong></span> Copyright ©
-			<script>document.write(new Date().getFullYear())</script>
-			 . All rights reserved.
-		</div>
-		<div>
-			Made with contents by <a target="_blank" class="text-secondary font-weight-bold" href="https://icons8.com">icons8</a> and <a target="_blank" class="text-secondary font-weight-bold" href="https://www.wowthemes.net/">Wow Themes</a>.
-		</div>
-	</div>
-</footer>
-    
-</main>
-<!--- end main -->
-    
-    
-<!--------------------------------------
-JAVASCRIPTS
---------------------------------------->    
-<script src="./assets/js/vendor/jquery.min.js" type="text/javascript"></script>
-<script src="./assets/js/vendor/popper.min.js" type="text/javascript"></script>
-<script src="./assets/js/vendor/bootstrap.min.js" type="text/javascript"></script>
-<script src="./assets/js/functions.js" type="text/javascript"></script>
-    
-<!-- Docs -->
-<script src="./assets/js/vendor/prism.js" type="text/javascript"></script>
-<script src="./assets/js/vendor/bootstrap-toc.js" type="text/javascript"></script>
-<script>
-    $(function() {
-      new ClipboardJS('.btn');
-      var navSelector = '#toc';
-      var $myNav = $(navSelector);
-      Toc.init({
-          $nav: $('#toc'),
-          $scope: $('#docsarea')
-        });
-      $('body').scrollspy({
-        target: navSelector
-      });        
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>About Us | LAU Christian Homeschool</title>
+  <meta name="description" content="Meet Dr. Joyce Lau and learn about the classical Christian homeschool community at LAU Christian Homeschool in northern Montgomery County, Maryland.">
+  <link rel="icon" type="image/png" href="./assets/img/favicon.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="./assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Q8REKBDCW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Q8REKBDCW', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
     });
-</script>
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="./index.html">
+        <img src="./assets/img/favicon.png" alt="" width="30" height="30">
+        <span>LAU Christian Homeschool</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span>Menu</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./courses.html">Courses</a></li>
+          <li><a href="./showcase.html">Showcase</a></li>
+          <li><a href="./resources.html">Resources</a></li>
+          <li><a href="./about.html" aria-current="page">About</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="https://lauhomeschool.sharepoint.com/" target="_blank" rel="noopener noreferrer">SharePoint <span class="nav-badge">Internal</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-<!-- Tooltips -->
-<script> $(function () { $('[data-toggle="tooltip"]').tooltip() }) </script>
-    
-<!-- Popovers -->    
-<script> 
-$(function () {
-$('[data-toggle="popover"]').popover()
-})
-$('.popover-dismiss').popover({
-  trigger: 'focus'
-})
-</script>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Who We Are</p>
+        <h1>About Us</h1>
+        <p class="lead">A classical Christian homeschool group gathering in northern Montgomery County, Maryland &mdash; growing in knowledge, curiosity, and Christ-like character.</p>
+      </div>
+    </section>
 
+    <section class="section">
+      <div class="container">
+        <div class="about-split">
+          <div class="prose">
+            <h2>Our Mission</h2>
+            <p>We are a Maryland-based homeschool group that uses classical models to equip our children with foundational knowledge in STEM, art, history, and literature. Most importantly, we guide them to develop Christ-like character and to live according to God&rsquo;s Word.</p>
+            <p>Our group meets in northern Montgomery County. Please <a href="./contact.html">contact us</a> if you would like to learn more about our co-op community.</p>
+
+            <h2>Head Teacher</h2>
+            <p>Dr. Joyce Lau received her doctorate degree in biochemistry from Johns Hopkins University Bloomberg School of Public Health. With a passion for teaching, she started homeschooling when her son entered second grade and has tutored IEW and Classical Conversations classes for several years in the community.</p>
+            <p>Dr. Lau also serves as the children&rsquo;s ministry deacon at her church, teaching Sunday school and supporting school administration. She homeschools her two children and enjoys reading and gardening.</p>
+          </div>
+
+          <figure class="scripture-card">
+            <blockquote>
+              &ldquo;Don&rsquo;t let anyone look down on you because you are young, but set an example for the believers in speech, in conduct, in love, in faith and in purity.&rdquo;
+            </blockquote>
+            <figcaption>&mdash; 1 Timothy 4:12</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="pillars-heading">Our Guiding Pillars</h2>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+            <p class="tag-label">01</p>
+            <h3>Classical Foundations</h3>
+            <p>Rooted in time-tested classical methods &mdash; building strong habits in grammar, writing, logic, world history, mathematics, and science.</p>
+          </article>
+          <article class="info-card">
+            <p class="tag-label">02</p>
+            <h3>Christ-Like Character</h3>
+            <p>Education begins with the heart. We encourage kindness, integrity, humility, and living faithfully according to Scripture.</p>
+          </article>
+          <article class="info-card">
+            <p class="tag-label">03</p>
+            <h3>Hands-On Discovery</h3>
+            <p>From biology labs and art projects to FIRST&reg; LEGO&reg; League robotics and field trips, students learn actively alongside peers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="./assets/img/favicon.png" alt="" width="24" height="24">
+            <span>LAUCHS.org</span>
+          </div>
+          <p>Classical Christian homeschool co-op in northern Montgomery County, Maryland &mdash; nurturing knowledge, wisdom, and Christ-like character.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="./courses.html">Courses &amp; Curriculum</a></li>
+            <li><a href="./showcase.html">Student Showcase</a></li>
+            <li><a href="./resources.html">Learning Resources</a></li>
+            <li><a href="./about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Community</h3>
+          <ul class="footer-links">
+            <li><a href="./contact.html">Contact Us</a></li>
+            <li><a href="https://lauhomeschool.sharepoint.com/" target="_blank" rel="noopener noreferrer">SharePoint (Internal)</a></li>
+            <li><a href="https://msde.maryland.gov/academics/homeschooling" target="_blank" rel="noopener noreferrer">MSDE Homeschooling</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> LAU Christian Homeschool. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./assets/js/main.js"></script>
 </body>
 </html>
