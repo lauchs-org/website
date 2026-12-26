@@ -1463,24 +1463,167 @@ dialog.lightbox::backdrop {
 
 @media (min-width: 56rem) {
   .contact-layout {
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 1fr 1.75fr;
   }
 }
 
-.form-frame {
+.contact-card {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  overflow: hidden;
+  padding: clamp(1.4rem, 3.2vw, 2.25rem);
   box-shadow: var(--shadow-card);
 }
 
-.form-frame iframe {
+.contact-card h2 {
+  font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.55rem);
+  margin-block-end: 0.35rem;
+}
+
+.contact-card > p {
+  color: var(--color-text-muted);
+  font-size: 0.96rem;
+  margin-block-end: 1.5rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+@media (min-width: 38rem) {
+  .field-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-weight: 600;
+  font-size: 0.94rem;
+  margin-block-end: 0.25rem;
+  color: var(--color-text);
+}
+
+.field label .req {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.hint {
   display: block;
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  margin-block-end: 0.35rem;
+}
+
+.field input,
+.field select,
+.field textarea {
   inline-size: 100%;
-  min-block-size: 62rem;
-  border: 0;
-  background: #ffffff;
+  padding: 0.65rem 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.field textarea {
+  resize: vertical;
+  min-block-size: 8.5rem;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-brand) 20%, transparent);
+}
+
+.error-msg {
+  display: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #b42318;
+  margin-block-start: 0.35rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .error-msg {
+    color: #fca5a5;
+  }
+}
+
+.field :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) {
+  border-color: #b42318;
+  background-color: color-mix(in srgb, #b42318 6%, var(--color-bg));
+}
+
+@media (prefers-color-scheme: dark) {
+  .field :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) {
+    border-color: #f87171;
+    background-color: color-mix(in srgb, #f87171 10%, var(--color-bg));
+  }
+}
+
+.field :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) ~ .error-msg {
+  display: block;
+}
+
+.field :is(input, select, textarea):is(:user-valid, .user-valid-fallback) {
+  border-color: color-mix(in srgb, #1b7a4f 65%, var(--color-border));
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  padding-block-start: 0.25rem;
+}
+
+.form-privacy {
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.form-status {
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.94rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-soft);
+}
+
+.form-status[hidden] {
+  display: none;
+}
+
+.form-status.is-success {
+  border-color: color-mix(in srgb, #1b7a4f 45%, transparent);
+  background: color-mix(in srgb, #1b7a4f 10%, transparent);
+}
+
+.form-status.is-error {
+  border-color: color-mix(in srgb, #b42318 45%, transparent);
+  background: color-mix(in srgb, #b42318 9%, transparent);
 }
 
 /* ==========================================================================

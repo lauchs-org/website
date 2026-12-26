@@ -10,10 +10,15 @@ Static website for **LAU Christian HomeSchool**, hosted with GitHub Pages.
 - `resources.html` &mdash; Curated STEM, enrichment, and Maryland homeschooling links
 - `college-admissions.html` &mdash; AdmitLens college admissions predictor tool (189 U.S. universities)
 - `about.html` &mdash; Mission, head teacher bio, 1 Timothy 4:12 verse, and guiding pillars
-- `contact.html` &mdash; Microsoft Forms inquiry page with direct link fallback
+- `contact.html` &mdash; Native accessible contact form (with Microsoft Form fallback link)
 - `assets/css/styles.css` &mdash; Modern vanilla CSS design system with automatic light/dark mode
-- `assets/js/main.js` &mdash; Lightweight ES module for responsive popover navigation, lightbox controls, and footer year
+- `assets/js/main.js` &mdash; Lightweight ES module for responsive popover navigation, lightbox controls, form validation, and footer year
 - `assets/img/` &mdash; Optimized WebP images with PNG/JPEG fallbacks
+
+## Enabling Email Delivery on `contact.html`
+
+1. Visit [web3forms.com](https://web3forms.com/), enter the email address where you want inquiries delivered, and copy your free access key.
+2. In `contact.html`, replace `YOUR_WEB3FORMS_ACCESS_KEY` with that key (or change `action` to a Formspree endpoint).
 
 ## Updating Content Each Semester
 
