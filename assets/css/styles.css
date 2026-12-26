@@ -772,9 +772,15 @@ a:hover {
 }
 
 .feature-banner {
-  background: #f4d03f;
-  aspect-ratio: 831 / 263;
+  background: #1f2a38;
+  aspect-ratio: 1200 / 539;
   overflow: hidden;
+}
+
+.feature-banner picture {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
 }
 
 .feature-banner img {
