@@ -1497,15 +1497,40 @@ dialog.lightbox::backdrop {
   gap: 1.15rem;
 }
 
-@media (min-width: 38rem) {
-  .field-row {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
 .field {
   display: flex;
   flex-direction: column;
+}
+
+@media (min-width: 38rem) {
+  .field-row {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto;
+    gap: 0 1.15rem;
+  }
+
+  .field-row .field {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    align-content: start;
+  }
+
+  .field-row .field label {
+    grid-row: 1;
+  }
+
+  .field-row .field .hint {
+    grid-row: 2;
+  }
+
+  .field-row .field :is(input, select, textarea) {
+    grid-row: 3;
+  }
+
+  .field-row .field .error-msg {
+    grid-row: 4;
+  }
 }
 
 .field label {
@@ -1531,7 +1556,7 @@ dialog.lightbox::backdrop {
 .field select,
 .field textarea {
   inline-size: 100%;
-  padding: 0.65rem 0.85rem;
+  padding: 0.6rem 0.85rem;
   font-family: var(--font-sans);
   font-size: 1rem;
   line-height: 1.45;
@@ -1540,6 +1565,11 @@ dialog.lightbox::backdrop {
   border: 1.5px solid var(--color-border);
   border-radius: var(--radius-sm);
   transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.field input,
+.field select {
+  min-block-size: 2.75rem;
 }
 
 .field textarea {
